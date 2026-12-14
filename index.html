@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ポップコーラス 継続レッスン生規約｜日本美声チューニング協会®</title>
+<meta name="description" content="ポップコーラスクラス 継続レッスン生の規約です。">
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --green-dark: #466600;
+    --green: #6a8f1a;
+    --green-light: #c1e573;
+    --green-pale: #f3f9e6;
+    --yellow: #ffe169;
+    --text: #333;
+    --muted: #666;
+    --accent: #e0504a;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+    color: var(--text);
+    line-height: 1.9;
+    background: #fff;
+    font-size: 16px;
+  }
+
+  /* ヘッダー */
+  header {
+    background: var(--green-dark);
+    color: #fff;
+    text-align: center;
+    padding: 22px 16px;
+    position: relative;
+  }
+  header::after {
+    content: "";
+    position: absolute;
+    left: 50%; bottom: -14px;
+    transform: translateX(-50%);
+    border: 14px solid transparent;
+    border-bottom: 0;
+    border-top-color: var(--green-dark);
+  }
+  header h1 {
+    margin: 0;
+    font-size: clamp(1.2rem, 4vw, 1.6rem);
+    letter-spacing: .12em;
+    font-weight: 600;
+  }
+
+  /* 目次 */
+  nav.toc {
+    max-width: 960px;
+    margin: 36px auto 0;
+    padding: 0 20px;
+  }
+  nav.toc ul {
+    list-style: none;
+    padding: 0; margin: 0;
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+  }
+  nav.toc a {
+    display: inline-block;
+    padding: 4px 14px;
+    border: 1px solid var(--green);
+    border-radius: 999px;
+    color: var(--green-dark);
+    text-decoration: none;
+    font-size: .85rem;
+  }
+  nav.toc a:hover { background: var(--green-pale); }
+
+  main { max-width: 960px; margin: 0 auto; padding: 0 20px 40px; }
+
+  /* 冒頭 */
+  .intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: center;
+    margin-top: 40px;
+  }
+  .intro img { width: 100%; border-radius: 6px; display: block; }
+  .mark {
+    background: linear-gradient(transparent 45%, var(--yellow) 45%);
+    font-weight: bold;
+  }
+  .red { color: var(--accent); font-weight: bold; }
+  .lead { font-size: 1.1rem; margin: 0 0 8px; }
+  .small { font-size: .85rem; color: var(--muted); }
+  .classes { list-style: none; padding: 0; margin: 4px 0 12px; }
+  .classes li::before { content: "▸ "; color: var(--green); }
+  .new-label { color: var(--accent); font-size: .85rem; font-weight: bold; }
+
+  /* セクション */
+  section { margin-top: 56px; }
+  section h2 {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 1.25rem;
+    color: var(--green-dark);
+    margin: 0 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--green-light);
+  }
+  section h2::before {
+    content: "";
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--green);
+    flex-shrink: 0;
+  }
+  .box {
+    background: var(--green-pale);
+    border-radius: 8px;
+    padding: 20px 26px;
+  }
+  .box p { margin: 0 0 1em; }
+  .box p:last-child { margin-bottom: 0; }
+  .note {
+    border-left: 4px solid var(--yellow);
+    background: #fffbe8;
+    padding: 10px 16px;
+    margin: 8px 0 16px;
+  }
+  .note p { margin: 0; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .two-col h3 {
+    margin: 0 0 10px;
+    font-size: 1.05rem;
+    color: var(--green-dark);
+  }
+
+  /* 最後に */
+  .closing { text-align: center; }
+  .closing .box { text-align: center; }
+
+  /* フッター */
+  footer {
+    background: var(--green-dark);
+    color: #fff;
+    padding: 40px 20px 20px;
+    margin-top: 60px;
+    font-size: .92rem;
+  }
+  footer .inner { max-width: 960px; margin: 0 auto; }
+  footer .org { font-size: 1.1rem; font-weight: bold; margin: 0 0 4px; }
+  footer dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; margin: 16px 0; }
+  footer dt { opacity: .8; }
+  footer dd { margin: 0; }
+  footer a { color: var(--yellow); }
+  footer .copy { text-align: center; font-size: .8rem; opacity: .8; margin-top: 30px; }
+
+  .to-top {
+    position: fixed; right: 16px; bottom: 16px;
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--green); color: #fff;
+    display: grid; place-items: center;
+    text-decoration: none; font-size: 1.2rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,.2);
+  }
+
+  @media (max-width: 720px) {
+    body { font-size: 15px; }
+    .intro, .two-col { grid-template-columns: 1fr; }
+    .intro figure { order: -1; }
+    .box { padding: 16px 18px; }
+  }
+  @media print {
+    nav.toc, .to-top { display: none; }
+    header::after { display: none; }
+  }
+</style>
+</head>
+<body id="top">
+
+<header>
+  <h1>ポップコーラス　継続レッスン規約</h1>
+</header>
+
+<nav class="toc" aria-label="目次">
+  <ul>
+    <li><a href="#overview">レッスン概要</a></li>
+    <li><a href="#schedule">スケジュール</a></li>
+    <li><a href="#lesson">レッスンについて</a></li>
+    <li><a href="#leave">休会・退会／お支払い</a></li>
+    <li><a href="#disclaimer">免責事項</a></li>
+    <li><a href="#contact">講師との連絡</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <div class="intro">
+    <div>
+      <p class="lead"><span class="mark">完全前金制</span> となっております。</p>
+      <p>クレジットカード決済・月謝袋払い<br>
+        <span class="small">のいずれかのお支払いをお選びください</span></p>
+
+      <p class="lead"><span class="mark">月2回 90分レッスン</span></p>
+      <ul class="classes">
+        <li>土曜朝クラス　10:40-12:10</li>
+        <li>木曜昼クラス　13:40-15:10</li>
+        <li>火曜夜クラス　18:50-20:20　<span class="red">※深夜料金</span></li>
+        <li>土曜昼クラス　13:40-15:10</li>
+      </ul>
+      <div class="note"><p><strong>【お月謝】</strong><br>土曜朝・木曜昼・土曜昼クラス：月額<span class="red">10,000円</span><br>火曜夜クラス：月額<span class="red">10,500円</span><br><span class="small">※火曜夜クラスのみ、追加で深夜料金が発生するクラスです。</span></p></div>
+    </div>
+    <figure style="margin:0">
+      <!-- 写真は images/main.jpg に置いてください（無い場合は非表示になります） -->
+      <img src="images/main.jpg" alt="ポップコーラスレッスンの様子" onerror="this.closest('figure').style.display='none'">
+    </figure>
+  </div>
+
+  <section id="overview">
+    <h2>レッスン概要</h2>
+    <div class="box">
+      <p>・入会金は<span class="red">5,000円</span>、2年目以降は<span class="mark">年会費3,000円</span>を頂戴しております。<br>
+        体験レッスン当日に入会登録した方は<span class="red">入会金無料！</span><br>
+        お友達を紹介→入会された場合は<span class="mark">2年目以降の年会費1年分無料！</span></p>
+      <p>・上記の入会金・年会費は、レッスンで使用する楽譜や音源の購入費および作成費に充当いたします。著作権の適切な管理のため、何卒ご協力をお願いいたします。</p>
+      <p>・レッスンの録音、録画はご自身での復習利用であれば可能です。ただし、記録されたものは個人使用のみとさせていただきます。</p>
+      <div class="note"><p>記録されたものをYouTubeなどの動画投稿サイト、Facebook、TikTok、Instagram、XなどのSNSに<strong>許可なくアップロードすることはご遠慮ください。</strong></p></div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <h2>レッスンスケジュール</h2>
+    <div class="box">
+      <p>・レッスン日の設定は年間カレンダーにて上半期（5月～10月）・下半期（11月～4月）のスケジュールをお知らせいたします。（カレンダーの<span class="mark">黄色丸</span>が実施日となります）</p>
+      <div class="note"><p><strong>【公開時期の目安】</strong><br>上半期発表：3月上旬<br>下半期発表：9月上旬</p></div>
+      <p>・もし、レッスン設定日で参加できない日がある場合は年2回ある調整日で振替レッスンにご参加ください。調整日の参加者が1人の場合は75分レッスンとなります。（カレンダーの<span style="color:var(--green);font-weight:bold">緑色丸</span>が調整日となります）<br>
+        自分が所属するクラス以外の曜日の調整日も参加可能です。</p>
+      <p>・レッスンの参加に関して、木曜↔土曜の間で通常レッスンや調整日のスイッチング参加も可能です。<br>
+        極力、近いお日にちでのスイッチング参加をお願いします。<br>
+        <span class="red">※火曜夜クラスで振替をご希望の方は、深夜料金加算のため一旦ご相談ください。</span><br>
+        また、火曜夜クラスから他のクラスへ振り替える場合も、差額の返金などはしておりませんのでご容赦ください。</p>
+    </div>
+  </section>
+
+  <section id="lesson">
+    <h2>レッスンについて</h2>
+    <div class="box">
+      <p>・当日に「レッスン日を間違えていた」や「忘れていた」等での欠席の場合、振替対応はいたしかねます。<br>
+        特に体調不良に関しましては、調整日への参加に変更をお勧めいたします。インフルエンザ、各種ウイルス疾患は講師や他の生徒様への感染の可能性がございますので、無理のないようにお願いいたします。（お越しにならないようお願いいたします。）</p>
+      <p>・台風や地震等による交通機関の運休の場合はキャンセル料は発生いたしません。前もって台風上陸の可能性が分かっている場合は、講師より実施予定日の前日お昼12:00までに確認のご連絡を差し上げます。</p>
+      <p>・遅刻された場合のレッスン時間延長は一切承りかねます。ご注意ください。来られてから残りの時間でのレッスン参加は可能です。</p>
+      <p>・体調不良、身内の不幸等のキャンセルは分かった時点でお申し出ください。<span class="red">無断当日キャンセル、またレッスン開始間際のご連絡は、いかなる理由でもレッスン消化となります。</span></p>
+      <p>・レッスン受講費の決済後に退会希望による差額の返金はいかなる理由でも対応しておりません。</p>
+    </div>
+  </section>
+
+  <section id="leave">
+    <h2>休会・退会／レッスン料支払い</h2>
+    <div class="two-col">
+      <div class="box">
+        <h3>休会・退会</h3>
+        <p>・参加クラスの曜日の変更、休会、退会をご希望される場合は<span class="mark">【希望月の前月20日】</span>までにお申し出ください。<br>
+          それ以降の申し出はシステムの関係上、翌々月での対応となります。</p>
+        <p>・休会は3カ月間有効となります。<br>
+          <span class="small">例）10月申し出 → 11〜1月休会有効</span></p>
+        <p>・休会の延長は承りかねます。<br>
+          4カ月目に復帰できなかった、かつ再度の受講希望の場合は再度入会金がかかります。</p>
+      </div>
+      <div class="box">
+        <h3>レッスン料支払い</h3>
+        <p>・ご入金の確認が取れたら本継続レッスン生となります。カード決済不備の場合、自動で2度ほど再決済がかかりますが、それでもお支払いの確認が取れなかった場合（月謝袋払いで期日までにご入金がない場合も含む）は個別でお声がけいたします。場合によっては退会の可能性があることもご留意ください。</p>
+        <p>・レッスンのお支払いは基本、毎月のカード決済・もしくは月謝袋払いとなります。</p>
+        <p>・欠席、レッスン時間短縮等による返金や割引きは一切承りかねます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="disclaimer">
+    <h2>免責事項</h2>
+    <div class="box">
+      <p>・宗教、オンラインサロン、また同様の団体への他の生徒様への勧誘はご遠慮ください。発覚した時点でご退会いただきます。また、少しでも誘われて返事に困った…などの事態が発生した場合は遠慮なく講師にお申し出ください。</p>
+      <p>・スタジオ内で故意による器物破損やその他トラブルが発生した場合はレッスンを即中断、賠償請求させていただくこともあります。</p>
+      <p>・他の生徒様および講師への社会的モラルに反する言動や迷惑行為が見られた場合、レッスンの受講をお断りする場合がございます。特にSNSでの書き込みは充分にご留意ください。</p>
+      <p>・レッスンを進めるに当たって、首～肩・腹部・背中・腕等に講師が触れる場合があります。触られたくない箇所がございましたらあらかじめお申し出ください。（腰にコルセットを巻いている、背中が日焼けしていて痛い etc.）</p>
+      <p>・レッスン中の生徒の不注意による怪我、行き帰りで発生した事故に関しまして当方は一切責任を負いません。</p>
+      <p>・講師への個別の質問、お中元・お歳暮、贈り物等、お食事のお誘いは全て辞退しております。お気持ちだけで結構です。</p>
+      <p>・新規の生徒様の場合、何かしらの身分が特定できない方は当方の判断でレッスン受講をお断りする場合があります。密室でのレッスンの特性上、ご了承ください。</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>講師との連絡について</h2>
+    <div class="box">
+      <p>・基本は公式LINE、メールで承ります。<span class="mark">48時間以内の返信</span>といたします。</p>
+      <p>・即座の返信・何往復ものやりとりはいたしかねます。また、送信時間もご考慮ください。過度なご自身の発声に関する悩み、生徒様からのレッスンに関係のないご相談、講師のプライベートに関することは一切お答えいたしかねます。<br>
+        <span class="small">※別途オプションで相談プランがございます。</span></p>
+      <p>・LINEを使用されていない方はPCメール等にてやりとりをさせていただきます。日中はレッスンを行なっていますので電話に出ることは限りなく不可能だとご留意ください。また常識の範囲の時間内でご連絡をいただきますよう、お願いいたします。</p>
+    </div>
+  </section>
+
+  <section class="closing">
+    <h2>最後に…</h2>
+    <div class="box">
+      <p>皆様にとってより良い学びになるように<br>全力でバックアップいたします。<br>どうぞよろしくお願いいたします！</p>
+      <p>その他、不明点がございましたら<br>お気軽に担当講師へ直接お尋ねください。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <p class="org">日本美声チューニング協会®</p>
+    <p style="margin:0">（運営：studio loopnotes合同会社）　代表　三浦 人美</p>
+    <dl>
+      <dt>所在地</dt><dd>〒530-0001<br>大阪府大阪市北区梅田1丁目2番2号<br>大阪駅前第2ビル12-12</dd>
+      <dt>メール</dt><dd><a href="mailto:mail.loopnotes@gmail.com">mail.loopnotes@gmail.com</a></dd>
+      <dt>LINE</dt><dd>@644pbubz</dd>
+      <dt>緊急連絡先</dt><dd>個別でお伝えします</dd>
+    </dl>
+    <p>やり取りの行き違いを防ぐため、LINEでのやり取りをお願いしております。</p>
+    <p>特商法についてはこちらのサイトをご覧ください。<br>
+      <a href="https://www.no-trouble.caa.go.jp/what/" target="_blank" rel="noopener">https://www.no-trouble.caa.go.jp/what/</a></p>
+    <p class="copy">Copyright 2026 日本美声チューニング協会®</p>
+  </div>
+</footer>
+
+<a href="#top" class="to-top" aria-label="ページの先頭へ">↑</a>
+
+</body>
+</html>
